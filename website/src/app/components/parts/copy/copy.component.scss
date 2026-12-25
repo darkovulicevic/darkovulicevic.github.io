@@ -21,17 +21,41 @@
     justify-self: start;
     display: inline-flex;
     align-items: center;
-    line-height: 0;
+    line-height: 1;
 }
 
 .this_logo {
-    display: block;
-    width: calc(2.75rem * 542 / 88);
-    height: 2.75rem;
-    background: url('/assets/brand/logo-lockup.png') no-repeat center / 100% 100%;
+    display: grid;
+    gap: 0.3rem;
+    line-height: 1;
     pointer-events: none;
     user-select: none;
     -webkit-user-select: none;
+}
+
+.this_logo_name {
+    font-size: 1.05rem;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    color: #f8fafc;
+    transition: color 160ms ease;
+}
+
+.this_logo_role {
+    font-size: 0.62rem;
+    font-weight: 650;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #5ce7ff;
+}
+
+.this_brand:hover .this_logo_name,
+.this_brand:focus-visible .this_logo_name {
+    color: #c9f7ff;
+}
+
+.this_brand:focus-visible {
+    outline: none;
 }
 
 .this_tagline {
