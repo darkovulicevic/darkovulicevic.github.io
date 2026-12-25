@@ -39,19 +39,6 @@
     overflow: hidden;
 }
 
-.this_spotlight {
-    position: absolute;
-    width: 34rem;
-    height: 34rem;
-    left: var(--spot-x, 50%);
-    top: var(--spot-y, 35%);
-    border-radius: 9999px;
-    transform: translate(-50%, -50%);
-    background: radial-gradient(circle, rgba(92, 231, 255, 0.16), transparent 68%);
-    opacity: var(--spot-on, 0);
-    transition: opacity 350ms ease;
-}
-
 .this_orb_track {
     position: absolute;
     inset: 0;
@@ -305,8 +292,7 @@
 }
 
 @media (max-width: 768px) {
-    .this_orb,
-    .this_spotlight {
+    .this_orb {
         display: none;
     }
 }
@@ -461,17 +447,12 @@
     }
 
     .this_orb_track,
-    .this_spotlight,
     .this_header,
     .this_to_top,
     .this_to_top_fill,
     .this_to_top_icon,
     .this_to_top_pct {
         transition: none;
-    }
-
-    .this_spotlight {
-        display: none;
     }
 }
 

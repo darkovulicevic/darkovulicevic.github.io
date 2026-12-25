@@ -26,9 +26,6 @@ export class LayoutComponent implements OnDestroy {
     public ringOffset: number = LayoutComponent.RING;
     public mx: number = 0;
     public my: number = 0;
-    public spotX: string = '50%';
-    public spotY: string = '35%';
-    public spotOn: number = 0;
     public portraitBg: string = 'none';
 
     private rafId: number = 0;
@@ -96,15 +93,11 @@ export class LayoutComponent implements OnDestroy {
             const ny = (event.clientY / window.innerHeight) * 2 - 1;
             this.mx = Math.max(-1, Math.min(1, nx));
             this.my = Math.max(-1, Math.min(1, ny));
-            this.spotX = `${(event.clientX / window.innerWidth) * 100}%`;
-            this.spotY = `${(event.clientY / window.innerHeight) * 100}%`;
-            this.spotOn = 1;
         });
     }
 
     @HostListener('document:mouseleave')
     public onPointerLeave(): void {
-        this.spotOn = 0;
         this.mx = 0;
         this.my = 0;
     }
